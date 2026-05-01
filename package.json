@@ -19,7 +19,7 @@
     "mongoose": "^9.0.0",
     "multer": "^2.0.2",
     "node-fetch": "^2.7.0",
-    "zod": "^4.1.13"
+    "zod": "^4.4.1"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
