@@ -2,7 +2,7 @@
   "name": "my-express-app",
   "scripts": {
     "dev": "ts-node-dev --respawn --transpile-only ./src/server.ts",
-   "build": "npx tsc -p tsconfig.json",
+   "build": "tsc",
     "start": "node dist/server.js"
   },
   "dependencies": {
@@ -19,7 +19,8 @@
     "mongoose": "^9.0.0",
     "multer": "^2.0.2",
     "node-fetch": "^2.7.0",
-    "zod": "^4.4.1"
+    "zod": "^4.4.1",
+    "typescript": "^5.9.3"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
