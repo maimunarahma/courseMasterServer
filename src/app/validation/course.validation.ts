@@ -10,10 +10,10 @@ const objectIdSchema = z.union([
   
   // Case 2: It's a string that needs to be validated and converted
   z.string()
-    .refine((id) => mongoose.Types.ObjectId.isValid(id), {
+    .refine((id: string) => mongoose.Types.ObjectId.isValid(id), {
       message: "Invalid ObjectId format",
     })
-    .transform((id) => new mongoose.Types.ObjectId(id)),
+    .transform((id: string) => new mongoose.Types.ObjectId(id)),
 ]);
 
 export const courseValidationSchema = z.object({
@@ -26,7 +26,7 @@ export const courseValidationSchema = z.object({
   thumbnail: z.string().optional(),
   instructorId: objectIdSchema,
   lessons: z.array(
-    z.string().refine(id => mongoose.Types.ObjectId.isValid(id), "Invalid ObjectId")
+    z.string().refine((id: string) => mongoose.Types.ObjectId.isValid(id), "Invalid ObjectId")
   ).optional(),
-  batch: z.string().refine(id => mongoose.Types.ObjectId.isValid(id), "Invalid ObjectId").optional()
+  batch: z.string().refine((id: string) => mongoose.Types.ObjectId.isValid(id), "Invalid ObjectId").optional()
 });
