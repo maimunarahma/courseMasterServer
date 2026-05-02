@@ -20,7 +20,10 @@
     "multer": "^2.0.2",
     "node-fetch": "^2.7.0",
     "zod": "^4.4.1",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
